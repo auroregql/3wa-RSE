@@ -1,0 +1,65 @@
+/* LIBRARIES */
+@import "libs/_reset.css";
+@import "libs/_utils.css";
+
+/* VARIABLES */
+@import "vars/_fonts.css";
+@import "vars/_colors.css";
+
+html {
+    font-size: 18px;
+}
+
+body {
+    display: grid;
+    grid-template-rows: minmax(8vh, max-content) minmax(92vh, max-content) minmax(10vh, max-content);
+
+    & > header {
+        background-color: var(--header-bg-color);
+        color: var(--header-color);
+
+        nav {
+            display: grid;
+            height: 100%;
+            padding: 0.5rem 0;
+
+            ul {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                align-self: center;
+
+                li {
+                    display: grid;
+                    text-align: center;
+
+                    button {
+                        background-color: transparent;
+                        border:none;
+                        color: var(--header-color);
+                        font-size: 1rem;
+                    }
+
+                    a {
+                        color: var(--header-color);
+                        text-decoration: none;
+                    }
+
+                    & > .dropdown-closed {
+                        display: none;
+                    }
+
+                    & > .dropdown-opened {
+                        position: absolute;
+                        top: 8.5vh;
+                        right: 30vw;
+                        padding: 2rem;
+                        display: grid;
+                        grid-template-columns: 1fr;
+                        row-gap: 1rem;
+                        background-color: var(--header-bg-color);
+                    }
+                }
+            }
+        }
+    }
+}
