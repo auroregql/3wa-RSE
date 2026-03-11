@@ -1,0 +1,6 @@
+:root {
+    --background-color: #ffffff;
+    /*modification de la couleur de fond du header pour un meilleur contraste*/
+    --header-bg-color: #000080;
+    --header-color: #ffffff;
+}
